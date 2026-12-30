@@ -1,5 +1,5 @@
 <!-- Profile Header -->
-<h1 align="center">👋 Yo, I'm NSSkull</h1>
+<h1 align="center">NS_Skull</h1>
 <h3 align="center">Developer • Builder • Minecraft Network Dev</h3>
 
 <p align="center">
@@ -20,7 +20,8 @@
 ---
 
 ## 🚀 Current Projects
-- 🟣 **Indigo** — Game Hosting Platform (Open-Source) 
+- 👟 **Stagger** — Running/Track timing app for Android and Web devices. (Closed-Source) | Unfinished
+- 🎧 **Turelo** — Music App available for all artists and users for free.  (Closed-Source) | Unfinished
 ---
 
 ## 🛠️ Tech Stack
@@ -46,7 +47,7 @@
 ---
 
 ## 🧩 Stuff I Like Building
-- ⚙️ Server optimization & scaling
+- ⚙️ Applications
 - 🧩 Custom plugins & Skript systems
 - 🎨 Menus, dashboards, UI polish
 - 🔐 Permissions, ranks, economies
@@ -56,7 +57,7 @@
 
 ## 📫 Contact
 - 💬 Discord: `ns_skull`
-- 🌐 Portfolio: [nsskull.top](https://nsskull.top)
+- 🌐 Portfolio: Coming Soon
 
 ---
 
